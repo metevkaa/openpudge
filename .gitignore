@@ -1,0 +1,9 @@
+work/
+xapk/
+tools/
+recovered/
+history_from_prev_chat.md
+reasoning_prev.md
+openpudge/build/
+openpudge/dist/
+*.zip

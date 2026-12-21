@@ -1,0 +1,46 @@
+{
+  "format": "openpudge-plugin",
+  "format_version": 1,
+  "id": "hard_mode",
+  "name": "Hard Mode",
+  "version": "1.0",
+  "author": "OpenPudge",
+  "description": "Хард-мод: боты стреляют чаще (1.2–4 с вместо 3–10 с), крюк летит быстрее (2200 вместо 1500), быстрее возвращается и анимируется.",
+  "patches": [
+    {
+      "name": "BaseBot_PW.StartHook_Delay",
+      "offset": 54832367,
+      "hex": "333333333333c33f"
+    },
+    {
+      "name": "BaseBot_PW.StartHook_DelayAnimations",
+      "offset": 54832397,
+      "hex": "333333333333c33f"
+    },
+    {
+      "name": "BaseBot_PW.HookStartSpeed",
+      "offset": 54832378,
+      "hex": "000000000030a140"
+    },
+    {
+      "name": "BaseBot_PW.HookReturnSpeed",
+      "offset": 54832389,
+      "hex": "0000000000406a40"
+    },
+    {
+      "name": "BaseBot_PW.HookReturnAttachSpeed",
+      "offset": 54832405,
+      "hex": "0000000000405040"
+    },
+    {
+      "name": "BaseBot_PW.Hook_Min",
+      "offset": 54832413,
+      "hex": "333333333333f33f"
+    },
+    {
+      "name": "BaseBot_PW.Hook_Max",
+      "offset": 54832421,
+      "hex": "0000000000001040"
+    }
+  ]
+}
