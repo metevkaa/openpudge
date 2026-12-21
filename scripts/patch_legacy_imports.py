@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Adds unused import 'OpenLevel' and names 'OpenLevel'/'Game_Map' to Player_PW legacy package.
-This lets the runtime 'one_life' plugin redirect the death path (ReSpawn) to OpenLevel('Game_Map')
+"""Adds unused import 'OpenLevel' and names 'OpenLevel'/'Menu_PW' to Player_PW legacy package.
+This lets the runtime 'one_life' plugin redirect the death path (ReSpawn) to OpenLevel('Menu_PW')
 with a same-length bytecode patch, without touching the OBB rebuild pipeline.
 Idempotent: skips if already patched."""
 import os, struct, shutil, sys
@@ -15,11 +15,11 @@ BK=os.path.join(ROOT,'work','legacy_orig',REL)
 
 def patch():
     p=ueparse.Package(UA)
-    if 'OpenLevel' in p.names and 'Game_Map' in p.names:
-        print('Player_PW already patched (OpenLevel/Game_Map present)')
+    if 'OpenLevel' in p.names and 'Menu_PW' in p.names:
+        print('Player_PW already patched (OpenLevel/Menu_PW present)')
         return
     if 'OpenLevel' not in p.names:
-        assert 'Game_Map' not in p.names
+        assert 'Menu_PW' not in p.names
     a=p.a
     # --- re-parse summary and record positions ---
     pos=0
@@ -76,7 +76,7 @@ def patch():
     def name_entry(s):
         b=s.encode()+b'\x00'
         return struct.pack('<i',len(b))+b+struct.pack('<HH',0,0)
-    names_new=name_entry('OpenLevel')+name_entry('Game_Map')
+    names_new=name_entry('OpenLevel')+name_entry('Menu_PW')
     imp_new=struct.pack('<iiiiiiii', idx_core,0, idx_obj,0, -46, new_name_open,0, 0)
 
     delta_names=len(names_new)
@@ -131,14 +131,14 @@ def patch():
     open(UA,'wb').write(new_a)
     # sanity: parse with ueparse
     p2=ueparse.Package(UA)
-    assert p2.names[508]=='OpenLevel' and p2.names[509]=='Game_Map'
+    assert p2.names[508]=='OpenLevel' and p2.names[509]=='Menu_PW'
     assert p2.imports[-1].name=='OpenLevel' and p2.imports[-1].outer==-46
     assert p2.total_header==new_len
     # verify export data slices unchanged for all exports
     for i,(e1,e2) in enumerate(zip(p.exports,p2.exports)):
         assert e1.name==e2.name and e1.size==e2.size
         assert p.data(e1)==p2.data(e2), f'export {i} {e1.name} data changed'
-    print('Player_PW patched: names 508=OpenLevel 509=Game_Map, new import', -(imp_cnt+1), 'delta', delta, 'new_len', new_len)
+    print('Player_PW patched: names 508=OpenLevel 509=Menu_PW, new import', -(imp_cnt+1), 'delta', delta, 'new_len', new_len)
 
 if __name__=='__main__':
     patch()

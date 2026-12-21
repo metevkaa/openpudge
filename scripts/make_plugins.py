@@ -20,7 +20,7 @@ one_life=json.load(open(os.path.join(ROOT,'work','one_life.json')))
 hard = {
     'format':'openpudge-plugin','format_version':1,
     'id':'hard_mode','name':'Hard Mode: One Life','version':'1.1','author':'OpenPudge',
-    'description':'Хард-мод с одной жизнью: боты стреляют чаще (1.2–4 с вместо 3–10 с), крюк летит быстрее (2200 вместо 1500), быстрее возвращается и анимируется. Если бот поймал игрока — уровень Game_Map загружается заново (одна жизнь).',
+    'description':'Хард-мод с одной жизнью: боты стреляют чаще (1.2–4 с вместо 3–10 с), крюк летит быстрее (2200 вместо 1500), быстрее возвращается и анимируется. Если бот поймал игрока — уровень Menu_PW загружается заново (одна жизнь).',
     'patches':[
         patch('BaseBot_PW','StartHook_Delay',0.15),
         patch('BaseBot_PW','StartHook_DelayAnimations',0.15),
@@ -109,7 +109,7 @@ lines.append('- **BaseBot_PW.HookReturnAttachSpeed** (double, 45) — скоро
 lines.append('- **BaseBot_PW.StartHook_Delay** (double, 0.29) и **StartHook_DelayAnimations** (double, 0.29) — задержки перед выстрелом/анимацией. Меньше → бот стреляет быстрее.')
 lines.append('- **BaseBot_PW.Hook_Min / Hook_Max** (double, 3 / 10) — случайная пауза между выстрелами бота (секунды). Меньше → агрессивнее.')
 lines.append('- **BaseBot_PW.ScaleBot** (double, 700) — стартовый радиус, на котором бот «сдувается» после попадания (в коде заменяется на 250).')
-lines.append('- **One Life (встроенный hard_mode)**: встроенный плагин `hard_mode` дополнительно заменяет вызовы `GameMode.ReSpawn(true)` в `Player_PW.ExecuteUbergraph_Player_PW` (смещения 0x346c9bd и 0x346cad2) на `OpenLevel(self, \"Game_Map\", true, \"\")` — при поимке игрока уровень загружается заново. Отдельного поля для этого нет: это байтовый патч байткода (41 байт → 19 байт + 22 NOP).')
+lines.append('- **One Life (встроенный hard_mode)**: встроенный плагин `hard_mode` дополнительно заменяет вызовы `GameMode.ReSpawn(true)` в `Player_PW.ExecuteUbergraph_Player_PW` (смещения 0x346c9bd и 0x346cad2) на `OpenLevel(self, \"Menu_PW\", true, \"\")` — при поимке игрока уровень загружается заново. Отдельного поля для этого нет: это байтовый патч байткода (41 байт → 19 байт + 22 NOP).')
 lines.append('- **Player_PW.DistanceHook**, **HookStartSpeed**, **HookReturnSpeed**, **HookReturnAttachSpeed** — параметры крюка игрока (одиночная игра). Меняй осторожно: это влияет на игрока.')
 lines.append('- **Player_PW_Child** — наследник Player_PW (скелет/анимации), его CDO содержит только дельты.')
 lines.append('- **Player_Pudge_MP.AnimDelay / SpeedHookStart / SpeedHookEnd / SpeedHookPudge** — параметры крюка в мультиплеере.')

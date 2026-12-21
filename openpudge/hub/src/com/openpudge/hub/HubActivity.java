@@ -221,7 +221,7 @@ public class HubActivity extends Activity {
         TextView hardDesc = text(
                 "Боты стреляют чаще и точнее: пауза 1.2–4 с вместо 3–10 с, " +
                 "скорость крюка 2200 вместо 1500, быстрее возврат и анимация. " +
-                "Одна жизнь: если бот поймал — уровень загружается заново.",
+                "Одна жизнь: если бот поймал — возврат в главное меню.",
                 13, COL_MUTED, false);
         hardDesc.setPadding(0, dp(4), 0, dp(8));
         hardCard.addView(hardDesc);

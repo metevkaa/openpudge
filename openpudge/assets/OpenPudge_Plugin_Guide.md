@@ -50,36 +50,36 @@ OpenPudge не пересобирает игру каждый раз. Хаб п�
 
 | Класс / пакет | Поле | Тип | OBB offset | Vanilla |
 |---|---|---|---|---|
-| BaseBot_PW | Movement | BoolProperty | 55292653 (0x34bb2ed) | 1 |
-| BaseBot_PW | StartHook_Delay | DoubleProperty | 55292654 (0x34bb2ee) | 0.29 |
-| BaseBot_PW | HookStartSpeed | DoubleProperty | 55292665 (0x34bb2f9) | 1500.0 |
-| BaseBot_PW | HookReturnSpeed | DoubleProperty | 55292676 (0x34bb304) | 150.0 |
-| BaseBot_PW | StartHook_DelayAnimations | DoubleProperty | 55292684 (0x34bb30c) | 0.29 |
-| BaseBot_PW | HookReturnAttachSpeed | DoubleProperty | 55292692 (0x34bb314) | 45.0 |
-| BaseBot_PW | Hook_Min | DoubleProperty | 55292700 (0x34bb31c) | 3.0 |
-| BaseBot_PW | Hook_Max | DoubleProperty | 55292708 (0x34bb324) | 10.0 |
-| BaseBot_PW | ScaleBot | DoubleProperty | 55292719 (0x34bb32f) | 700.0 |
-| BaseBot_PW | StopHook | BoolProperty | 55292727 (0x34bb337) | 1 |
-| Player_PW | Movement | BoolProperty | 54994711 (0x3472717) | 1 |
-| Player_PW | StartHook_DelayAnimations | DoubleProperty | 54994712 (0x3472718) | 0.29 |
-| Player_PW | DistanceHook | DoubleProperty | 54994720 (0x3472720) | 1300.0 |
-| Player_PW | HookStartSpeed | DoubleProperty | 54994731 (0x347272b) | 1500.0 |
-| Player_PW | HookReturnAttachSpeed | DoubleProperty | 54994742 (0x3472736) | 45.0 |
-| Player_PW | HookReturnSpeed | DoubleProperty | 54994750 (0x347273e) | 150.0 |
-| Player_PW | NePopalSaund | BoolProperty | 54994758 (0x3472746) | 1 |
-| Player_PW | Is_Puck | BoolProperty | 54994762 (0x347274a) | 1 |
-| Player_PW | Pudge_i_TOY_ChainVisibility | DoubleProperty | 54994763 (0x347274b) | 0.01 |
-| SaveGame_PW | Rang_LVL | IntProperty | 54684270 (0x3426a6e) | 256 |
-| SaveGame_PW | SaveGarderomSlotHook | IntProperty | 54684298 (0x3426a8a) | 1094137401 |
-| SaveGame_PW | SaveGarderomSlotHero | IntProperty | 54684302 (0x3426a8e) | 910571073 |
-| Player_Pudge_MP | Movement | BoolProperty | 52003920 (0x3198450) | 1 |
-| Player_Pudge_MP | AnimDelay | DoubleProperty | 52003921 (0x3198451) | 0.29 |
-| Player_Pudge_MP | SpeedHookStart | DoubleProperty | 52003929 (0x3198459) | 1000.0 |
-| Player_Pudge_MP | SpeedHookEnd | DoubleProperty | 52003940 (0x3198464) | 3000.0 |
-| Player_Pudge_MP | SpeedHookPudge | DoubleProperty | 52003954 (0x3198472) | 1200.0 |
-| Player_Pudge_MP | ISPuck | BoolProperty | 52003962 (0x319847a) | 1 |
-| Player_Pudge_MP | Hook_KD | BoolProperty | 52003983 (0x319848f) | 1 |
-| Player_Pudge_MP | NewVar_0 | BoolProperty | 52003984 (0x3198490) | 88 |
+| BaseBot_PW | Movement | BoolProperty | 41264348 (0x275a4dc) | 1 |
+| BaseBot_PW | StartHook_Delay | DoubleProperty | 41264349 (0x275a4dd) | 0.29 |
+| BaseBot_PW | HookStartSpeed | DoubleProperty | 41264360 (0x275a4e8) | 1500.0 |
+| BaseBot_PW | HookReturnSpeed | DoubleProperty | 41264371 (0x275a4f3) | 150.0 |
+| BaseBot_PW | StartHook_DelayAnimations | DoubleProperty | 41264379 (0x275a4fb) | 0.29 |
+| BaseBot_PW | HookReturnAttachSpeed | DoubleProperty | 41264387 (0x275a503) | 45.0 |
+| BaseBot_PW | Hook_Min | DoubleProperty | 41264395 (0x275a50b) | 3.0 |
+| BaseBot_PW | Hook_Max | DoubleProperty | 41264403 (0x275a513) | 10.0 |
+| BaseBot_PW | ScaleBot | DoubleProperty | 41264414 (0x275a51e) | 700.0 |
+| BaseBot_PW | StopHook | BoolProperty | 41264422 (0x275a526) | 1 |
+| Player_PW | Movement | BoolProperty | 39688131 (0x25d97c3) | 1 |
+| Player_PW | StartHook_DelayAnimations | DoubleProperty | 39688132 (0x25d97c4) | 0.29 |
+| Player_PW | DistanceHook | DoubleProperty | 39688140 (0x25d97cc) | 1300.0 |
+| Player_PW | HookStartSpeed | DoubleProperty | 39688151 (0x25d97d7) | 1500.0 |
+| Player_PW | HookReturnAttachSpeed | DoubleProperty | 39688162 (0x25d97e2) | 45.0 |
+| Player_PW | HookReturnSpeed | DoubleProperty | 39688170 (0x25d97ea) | 150.0 |
+| Player_PW | NePopalSaund | BoolProperty | 39688178 (0x25d97f2) | 1 |
+| Player_PW | Is_Puck | BoolProperty | 39688182 (0x25d97f6) | 1 |
+| Player_PW | Pudge_i_TOY_ChainVisibility | DoubleProperty | 39688183 (0x25d97f7) | 0.01 |
+| SaveGame_PW | Rang_LVL | IntProperty | 39215111 (0x2566007) | 256 |
+| SaveGame_PW | SaveGarderomSlotHook | IntProperty | 39215139 (0x2566023) | 1094137401 |
+| SaveGame_PW | SaveGarderomSlotHero | IntProperty | 39215143 (0x2566027) | 910571073 |
+| Player_Pudge_MP | Movement | BoolProperty | 29737425 (0x1c5c1d1) | 1 |
+| Player_Pudge_MP | AnimDelay | DoubleProperty | 29737426 (0x1c5c1d2) | 0.29 |
+| Player_Pudge_MP | SpeedHookStart | DoubleProperty | 29737434 (0x1c5c1da) | 1000.0 |
+| Player_Pudge_MP | SpeedHookEnd | DoubleProperty | 29737445 (0x1c5c1e5) | 3000.0 |
+| Player_Pudge_MP | SpeedHookPudge | DoubleProperty | 29737459 (0x1c5c1f3) | 1200.0 |
+| Player_Pudge_MP | ISPuck | BoolProperty | 29737467 (0x1c5c1fb) | 1 |
+| Player_Pudge_MP | Hook_KD | BoolProperty | 29737488 (0x1c5c210) | 1 |
+| Player_Pudge_MP | NewVar_0 | BoolProperty | 29737489 (0x1c5c211) | 88 |
 
 ### Что делают поля
 
@@ -89,7 +89,7 @@ OpenPudge не пересобирает игру каждый раз. Хаб п�
 - **BaseBot_PW.StartHook_Delay** (double, 0.29) и **StartHook_DelayAnimations** (double, 0.29) — задержки перед выстрелом/анимацией. Меньше → бот стреляет быстрее.
 - **BaseBot_PW.Hook_Min / Hook_Max** (double, 3 / 10) — случайная пауза между выстрелами бота (секунды). Меньше → агрессивнее.
 - **BaseBot_PW.ScaleBot** (double, 700) — стартовый радиус, на котором бот «сдувается» после попадания (в коде заменяется на 250).
-- **One Life (встроенный hard_mode)**: встроенный плагин `hard_mode` дополнительно заменяет вызовы `GameMode.ReSpawn(true)` в `Player_PW.ExecuteUbergraph_Player_PW` (смещения 0x346c9bd и 0x346cad2) на `OpenLevel(self, "Game_Map", true, "")` — при поимке игрока уровень загружается заново. Отдельного поля для этого нет: это байтовый патч байткода (41 байт → 19 байт + 22 NOP).
+- **One Life (встроенный hard_mode)**: встроенный плагин `hard_mode` дополнительно заменяет вызовы `GameMode.ReSpawn(true)` в `Player_PW.ExecuteUbergraph_Player_PW` (смещения 0x346c9bd и 0x346cad2) на `OpenLevel(self, "Menu_PW", true, "")` — при поимке игрока уровень загружается заново. Отдельного поля для этого нет: это байтовый патч байткода (41 байт → 19 байт + 22 NOP).
 - **Player_PW.DistanceHook**, **HookStartSpeed**, **HookReturnSpeed**, **HookReturnAttachSpeed** — параметры крюка игрока (одиночная игра). Меняй осторожно: это влияет на игрока.
 - **Player_PW_Child** — наследник Player_PW (скелет/анимации), его CDO содержит только дельты.
 - **Player_Pudge_MP.AnimDelay / SpeedHookStart / SpeedHookEnd / SpeedHookPudge** — параметры крюка в мультиплеере.
