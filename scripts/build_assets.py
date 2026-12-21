@@ -85,3 +85,37 @@ for k,rel in interesting.items():
     print(k,'ucas base',hex(info['_ucas_offset']),'obb base',hex(info['_obb_base']))
 open(os.path.join(WORK,'offsets.json'),'w').write(json.dumps(offsets,indent=1,ensure_ascii=False))
 print('offsets written')
+
+# ---------------------------------------------------------------------------
+# One-life patch offsets: Player_PW ExecuteUbergraph death path (ReSpawn -> OpenLevel)
+# ---------------------------------------------------------------------------
+import struct as _st
+def build_one_life():
+    path=os.path.join(LEGACY,'PudgeWars','Content','PudgeWars','Blueprints','Player_PW.uasset')
+    bpj=__import__('ueparse').Package(path)
+    helper=bpclass.BP.__new__(bpclass.BP); helper.p=bpj
+    fn=[e for e in bpj.exports if e.name=='ExecuteUbergraph_Player_PW'][0]
+    d=bpj.data(fn)
+    r8=ueparse.R(d,14); nprop=r8.i32()
+    for _ in range(nprop): helper.read_prop(r8)
+    bsize=r8.i32(); ssize=r8.i32(); code_start=r8.p
+    # locate the function export data in the rebuilt ucas by a unique long slice
+    probe=d[:128]
+    pos=ucas.find(probe)
+    if pos<0: raise Exception('Player_PW ExecuteUbergraph not found in ucas')
+    code_pos=pos+code_start
+    code=ucas[code_pos:code_pos+ssize]
+    # expected ReSpawn context statements (41 bytes each) at true offsets 597 and 874
+    repl=(b'\x68'+_st.pack('<i',-250)+b'\x17\x21'+_st.pack('<ii',509,0)+b'\x27\x1f\x00\x16')
+    repl=repl+b'\x0b'*(41-len(repl))
+    assert len(repl)==41
+    patches=[]
+    for off in (597,874):
+        seg=code[off:off+41]
+        assert seg[0]==0x19 and seg.endswith(b'\x45\xcb\x00\x00\x00\x00\x00\x00\x00\x27\x16'), (off,seg.hex())
+        patches.append({'name':f'Player_PW.OneLife@{"a" if off==597 else "b"}',
+                        'offset': data_off['PudgeWars-Android_ETC2.ucas']+code_pos+off,
+                        'hex': repl.hex()})
+    open(os.path.join(WORK,'one_life.json'),'w').write(json.dumps(patches,indent=1))
+    print('one_life patches:',[(p['name'],hex(p['offset'])) for p in patches])
+build_one_life()

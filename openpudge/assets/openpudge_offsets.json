@@ -1,364 +1,364 @@
 {
  "BaseBot_PW": {
   "_package": "/Game/PudgeWars/Blueprints/AI/Base_Bot/BaseBot_PW",
-  "_ucas_offset": 43716152,
+  "_ucas_offset": 44176439,
   "_size": 135,
   "props": {
    "UberGraphFrame": {
-    "ucas_offset": 43716184,
+    "ucas_offset": 44176471,
     "type": "StructProperty",
     "default": "U:0001",
-    "obb_offset": 54832364
+    "obb_offset": 55292651
    },
    "Movement": {
-    "ucas_offset": 43716186,
+    "ucas_offset": 44176473,
     "type": "BoolProperty",
     "default": 1,
-    "obb_offset": 54832366
+    "obb_offset": 55292653
    },
    "StartHook_Delay": {
-    "ucas_offset": 43716187,
+    "ucas_offset": 44176474,
     "type": "DoubleProperty",
     "default": 0.29,
-    "obb_offset": 54832367
+    "obb_offset": 55292654
    },
    "TimerVar_HookStart": {
-    "ucas_offset": 43716195,
+    "ucas_offset": 44176482,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 54832375
+    "obb_offset": 55292662
    },
    "HookStartSpeed": {
-    "ucas_offset": 43716198,
+    "ucas_offset": 44176485,
     "type": "DoubleProperty",
     "default": 1500.0,
-    "obb_offset": 54832378
+    "obb_offset": 55292665
    },
    "TimerVar_ReturnHook": {
-    "ucas_offset": 43716206,
+    "ucas_offset": 44176493,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 54832386
+    "obb_offset": 55292673
    },
    "HookReturnSpeed": {
-    "ucas_offset": 43716209,
+    "ucas_offset": 44176496,
     "type": "DoubleProperty",
     "default": 150.0,
-    "obb_offset": 54832389
+    "obb_offset": 55292676
    },
    "StartHook_DelayAnimations": {
-    "ucas_offset": 43716217,
+    "ucas_offset": 44176504,
     "type": "DoubleProperty",
     "default": 0.29,
-    "obb_offset": 54832397
+    "obb_offset": 55292684
    },
    "HookReturnAttachSpeed": {
-    "ucas_offset": 43716225,
+    "ucas_offset": 44176512,
     "type": "DoubleProperty",
     "default": 45.0,
-    "obb_offset": 54832405
+    "obb_offset": 55292692
    },
    "Hook_Min": {
-    "ucas_offset": 43716233,
+    "ucas_offset": 44176520,
     "type": "DoubleProperty",
     "default": 3.0,
-    "obb_offset": 54832413
+    "obb_offset": 55292700
    },
    "Hook_Max": {
-    "ucas_offset": 43716241,
+    "ucas_offset": 44176528,
     "type": "DoubleProperty",
     "default": 10.0,
-    "obb_offset": 54832421
+    "obb_offset": 55292708
    },
    "TimerScale": {
-    "ucas_offset": 43716249,
+    "ucas_offset": 44176536,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 54832429
+    "obb_offset": 55292716
    },
    "ScaleBot": {
-    "ucas_offset": 43716252,
+    "ucas_offset": 44176539,
     "type": "DoubleProperty",
     "default": 700.0,
-    "obb_offset": 54832432
+    "obb_offset": 55292719
    },
    "StopHook": {
-    "ucas_offset": 43716260,
+    "ucas_offset": 44176547,
     "type": "BoolProperty",
     "default": 1,
-    "obb_offset": 54832440
+    "obb_offset": 55292727
    }
   },
-  "_obb_base": 54832332
+  "_obb_base": 55292619
  },
  "Player_PW": {
   "_package": "/Game/PudgeWars/Blueprints/Player_PW",
-  "_ucas_offset": 42421335,
+  "_ucas_offset": 43878505,
   "_size": 107,
   "props": {
    "UberGraphFrame": {
-    "ucas_offset": 42421359,
+    "ucas_offset": 43878529,
     "type": "StructProperty",
     "default": "U:0001",
-    "obb_offset": 53537539
+    "obb_offset": 54994709
    },
    "Movement": {
-    "ucas_offset": 42421361,
+    "ucas_offset": 43878531,
     "type": "BoolProperty",
     "default": 1,
-    "obb_offset": 53537541
+    "obb_offset": 54994711
    },
    "StartHook_DelayAnimations": {
-    "ucas_offset": 42421362,
+    "ucas_offset": 43878532,
     "type": "DoubleProperty",
     "default": 0.29,
-    "obb_offset": 53537542
+    "obb_offset": 54994712
    },
    "DistanceHook": {
-    "ucas_offset": 42421370,
+    "ucas_offset": 43878540,
     "type": "DoubleProperty",
     "default": 1300.0,
-    "obb_offset": 53537550
+    "obb_offset": 54994720
    },
    "TimerVar_HookStart": {
-    "ucas_offset": 42421378,
+    "ucas_offset": 43878548,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 53537558
+    "obb_offset": 54994728
    },
    "HookStartSpeed": {
-    "ucas_offset": 42421381,
+    "ucas_offset": 43878551,
     "type": "DoubleProperty",
     "default": 1500.0,
-    "obb_offset": 53537561
+    "obb_offset": 54994731
    },
    "TimerVar_ReturnHook": {
-    "ucas_offset": 42421389,
+    "ucas_offset": 43878559,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 53537569
+    "obb_offset": 54994739
    },
    "HookReturnAttachSpeed": {
-    "ucas_offset": 42421392,
+    "ucas_offset": 43878562,
     "type": "DoubleProperty",
     "default": 45.0,
-    "obb_offset": 53537572
+    "obb_offset": 54994742
    },
    "HookReturnSpeed": {
-    "ucas_offset": 42421400,
+    "ucas_offset": 43878570,
     "type": "DoubleProperty",
     "default": 150.0,
-    "obb_offset": 53537580
+    "obb_offset": 54994750
    },
    "NePopalSaund": {
-    "ucas_offset": 42421408,
+    "ucas_offset": 43878578,
     "type": "BoolProperty",
     "default": 1,
-    "obb_offset": 53537588
+    "obb_offset": 54994758
    },
    "TimerScale": {
-    "ucas_offset": 42421409,
+    "ucas_offset": 43878579,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 53537589
+    "obb_offset": 54994759
    },
    "Is_Puck": {
-    "ucas_offset": 42421412,
+    "ucas_offset": 43878582,
     "type": "BoolProperty",
     "default": 1,
-    "obb_offset": 53537592
+    "obb_offset": 54994762
    },
    "Pudge_i_TOY_ChainVisibility": {
-    "ucas_offset": 42421413,
+    "ucas_offset": 43878583,
     "type": "DoubleProperty",
     "default": 0.01,
-    "obb_offset": 53537593
+    "obb_offset": 54994763
    }
   },
-  "_obb_base": 53537515
+  "_obb_base": 54994685
  },
  "Player_PW_Child": {
   "_package": "/Game/PudgeWars/Blueprints/Player_PW_Child",
-  "_ucas_offset": 42169415,
+  "_ucas_offset": 43614329,
   "_size": 46,
   "props": {
    "UberGraphFrame": {
-    "ucas_offset": 42169423,
+    "ucas_offset": 43614337,
     "type": "StructProperty",
     "default": "U:0001",
-    "obb_offset": 53285603
+    "obb_offset": 54730517
    }
   },
-  "_obb_base": 53285595
+  "_obb_base": 54730509
  },
  "GM_PW": {
   "_package": "/Game/PudgeWars/Blueprints/GM_PW",
-  "_ucas_offset": 42209390,
+  "_ucas_offset": 43656201,
   "_size": 769,
   "props": {
    "UberGraphFrame": {
-    "ucas_offset": 42209399,
+    "ucas_offset": 43656210,
     "type": "StructProperty",
     "default": "U:0001",
-    "obb_offset": 53325579
+    "obb_offset": 54772390
    },
    "SpawnBotLocation": {
-    "ucas_offset": 42209401,
+    "ucas_offset": 43656212,
     "type": "ArrayProperty",
     "default": "05000000000700000000000000000000",
-    "obb_offset": 53325581
+    "obb_offset": 54772392
    },
    "ReSpawnPlayerLocation": {
-    "ucas_offset": 42209417,
+    "ucas_offset": 43656228,
     "type": "ArrayProperty",
     "default": "000000000000000000000000f03f0000",
-    "obb_offset": 53325597
+    "obb_offset": 54772408
    },
    "SpawnPlayerStartGame": {
-    "ucas_offset": 42209433,
+    "ucas_offset": 43656244,
     "type": "StructProperty",
     "default": "0000000000800000000000608e4000000000006098c00000000000005740000000000000f03f000000000000f03f000000000000f03f000700000000000000000000000000000000000000000000f03f00000000000000800000000000608e40",
-    "obb_offset": 53325613
+    "obb_offset": 54772424
    }
   },
-  "_obb_base": 53325570
+  "_obb_base": 54772381
  },
  "BaseBot_AIController_PW": {
   "_package": "/Game/PudgeWars/Blueprints/AI/Base_Bot/BaseBot_AIController_PW",
-  "_ucas_offset": 42638972,
+  "_ucas_offset": 44109236,
   "_size": 26,
   "props": {
    "UberGraphFrame": {
-    "ucas_offset": 42638980,
+    "ucas_offset": 44109244,
     "type": "StructProperty",
     "default": "U:0001",
-    "obb_offset": 53755160
+    "obb_offset": 55225424
    }
   },
-  "_obb_base": 53755152
+  "_obb_base": 55225416
  },
  "SaveGame_PW": {
   "_package": "/Game/PudgeWars/Blueprints/SaveGame/SaveGame_PW",
-  "_ucas_offset": 42123203,
+  "_ucas_offset": 43568080,
   "_size": 99,
   "props": {
    "PlayerName": {
-    "ucas_offset": 42123209,
+    "ucas_offset": 43568086,
     "type": "TextProperty",
     "default": "",
-    "obb_offset": 53239389
+    "obb_offset": 54684266
    },
    "Rang_LVL": {
-    "ucas_offset": 42123213,
+    "ucas_offset": 43568090,
     "type": "IntProperty",
     "default": 256,
-    "obb_offset": 53239393
+    "obb_offset": 54684270
    },
    "SaveGarderob": {
-    "ucas_offset": 42123217,
+    "ucas_offset": 43568094,
     "type": "StructProperty",
     "default": "000021000000363646383632453234323030354545323341",
-    "obb_offset": 53239397
+    "obb_offset": 54684274
    },
    "SaveGarderomSlotHook": {
-    "ucas_offset": 42123241,
+    "ucas_offset": 43568118,
     "type": "IntProperty",
     "default": 1094137401,
-    "obb_offset": 53239421
+    "obb_offset": 54684298
    },
    "SaveGarderomSlotHero": {
-    "ucas_offset": 42123245,
+    "ucas_offset": 43568122,
     "type": "IntProperty",
     "default": 910571073,
-    "obb_offset": 53239425
+    "obb_offset": 54684302
    }
   },
-  "_obb_base": 53239383
+  "_obb_base": 54684260
  },
  "Player_Pudge_MP": {
   "_package": "/Game/PudgeWars/Multiplayer/Player/Player_Pudge",
-  "_ucas_offset": 40526137,
+  "_ucas_offset": 40887710,
   "_size": 116,
   "props": {
    "UberGraphFrame": {
-    "ucas_offset": 40526165,
+    "ucas_offset": 40887738,
     "type": "StructProperty",
     "default": "U:0001",
-    "obb_offset": 51642345
+    "obb_offset": 52003918
    },
    "Movement": {
-    "ucas_offset": 40526167,
+    "ucas_offset": 40887740,
     "type": "BoolProperty",
     "default": 1,
-    "obb_offset": 51642347
+    "obb_offset": 52003920
    },
    "AnimDelay": {
-    "ucas_offset": 40526168,
+    "ucas_offset": 40887741,
     "type": "DoubleProperty",
     "default": 0.29,
-    "obb_offset": 51642348
+    "obb_offset": 52003921
    },
    "SpeedHookStart": {
-    "ucas_offset": 40526176,
+    "ucas_offset": 40887749,
     "type": "DoubleProperty",
     "default": 1000.0,
-    "obb_offset": 51642356
+    "obb_offset": 52003929
    },
    "TimerHookStart": {
-    "ucas_offset": 40526184,
+    "ucas_offset": 40887757,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 51642364
+    "obb_offset": 52003937
    },
    "SpeedHookEnd": {
-    "ucas_offset": 40526187,
+    "ucas_offset": 40887760,
     "type": "DoubleProperty",
     "default": 3000.0,
-    "obb_offset": 51642367
+    "obb_offset": 52003940
    },
    "Timer_HookReturn": {
-    "ucas_offset": 40526195,
+    "ucas_offset": 40887768,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 51642375
+    "obb_offset": 52003948
    },
    "TimerHookPudge": {
-    "ucas_offset": 40526198,
+    "ucas_offset": 40887771,
     "type": "StructProperty",
     "default": "T:800301",
-    "obb_offset": 51642378
+    "obb_offset": 52003951
    },
    "SpeedHookPudge": {
-    "ucas_offset": 40526201,
+    "ucas_offset": 40887774,
     "type": "DoubleProperty",
     "default": 1200.0,
-    "obb_offset": 51642381
+    "obb_offset": 52003954
    },
    "ISPuck": {
-    "ucas_offset": 40526209,
+    "ucas_offset": 40887782,
     "type": "BoolProperty",
     "default": 1,
-    "obb_offset": 51642389
+    "obb_offset": 52003962
    },
    "Set Color Text": {
-    "ucas_offset": 40526210,
+    "ucas_offset": 40887783,
     "type": "StructProperty",
     "default": "8005020000803f000000000000803f0000803f01",
-    "obb_offset": 51642390
+    "obb_offset": 52003963
    },
    "Hook_KD": {
-    "ucas_offset": 40526230,
+    "ucas_offset": 40887803,
     "type": "BoolProperty",
     "default": 1,
-    "obb_offset": 51642410
+    "obb_offset": 52003983
    },
    "NewVar_0": {
-    "ucas_offset": 40526231,
+    "ucas_offset": 40887804,
     "type": "BoolProperty",
     "default": 88,
-    "obb_offset": 51642411
+    "obb_offset": 52003984
    }
   },
-  "_obb_base": 51642317
+  "_obb_base": 52003890
  }
 }

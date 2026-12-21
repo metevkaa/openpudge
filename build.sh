@@ -17,10 +17,14 @@ if [ ! -d work/legacy ]; then
   (cd work/obb && unzip -q -o ../base/com.Ikrut.PudgeWars.apk assets/main.obb.png && unzip -q -o assets/main.obb.png)
   tools/retoc_cli-x86_64-unknown-linux-gnu/retoc to-legacy work/obb/PudgeWars/Content/Paks work/legacy
 fi
-if [ ! -f work/rebuilt/PudgeWars-Android_ETC2.ucas ]; then
+# Add the unused OpenLevel import + Game_Map/OpenLevel names used by the One Life plugin
+python3 scripts/patch_legacy_imports.py
+if [ ! -f work/rebuilt/PudgeWars-Android_ETC2.ucas ] || [ ! -f work/.rebuilt_patched_v1 ]; then
   mkdir -p work/rebuilt
+  rm -f work/rebuilt/PudgeWars-Android_ETC2.utoc work/rebuilt/PudgeWars-Android_ETC2.ucas
   tools/retoc_cli-x86_64-unknown-linux-gnu/retoc to-zen --version UE5_3 work/legacy work/rebuilt/PudgeWars-Android_ETC2.utoc
   cp work/obb/PudgeWars/Content/Paks/global.* work/rebuilt/
+  touch work/.rebuilt_patched_v1
 fi
 
 # 1. OBB + patch offsets
@@ -58,5 +62,5 @@ KS=openpudge/keystore/openpudge.jks
   -storepass openpudge -keypass openpudge -dname "CN=OpenPudge, OU=Mod, O=OpenPudge, C=RU" >/dev/null 2>&1
 "$BT/zipalign" -f -p 4 openpudge/build/openpudge-unsigned-dex.apk openpudge/build/openpudge-aligned.apk
 "$BT/apksigner" sign --ks "$KS" --ks-pass pass:openpudge --key-pass pass:openpudge --ks-key-alias openpudge \
-  --out openpudge/build/OpenPudge-1.0.apk openpudge/build/openpudge-aligned.apk
-echo "Built: openpudge/build/OpenPudge-1.0.apk"
+  --out openpudge/build/OpenPudge-1.1.apk openpudge/build/openpudge-aligned.apk
+echo "Built: openpudge/build/OpenPudge-1.1.apk"

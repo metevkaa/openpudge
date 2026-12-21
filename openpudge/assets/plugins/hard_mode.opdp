@@ -2,45 +2,55 @@
   "format": "openpudge-plugin",
   "format_version": 1,
   "id": "hard_mode",
-  "name": "Hard Mode",
-  "version": "1.0",
+  "name": "Hard Mode: One Life",
+  "version": "1.1",
   "author": "OpenPudge",
-  "description": "Хард-мод: боты стреляют чаще (1.2–4 с вместо 3–10 с), крюк летит быстрее (2200 вместо 1500), быстрее возвращается и анимируется.",
+  "description": "Хард-мод с одной жизнью: боты стреляют чаще (1.2–4 с вместо 3–10 с), крюк летит быстрее (2200 вместо 1500), быстрее возвращается и анимируется. Если бот поймал игрока — уровень Game_Map загружается заново (одна жизнь).",
   "patches": [
     {
       "name": "BaseBot_PW.StartHook_Delay",
-      "offset": 54832367,
+      "offset": 55292654,
       "hex": "333333333333c33f"
     },
     {
       "name": "BaseBot_PW.StartHook_DelayAnimations",
-      "offset": 54832397,
+      "offset": 55292684,
       "hex": "333333333333c33f"
     },
     {
       "name": "BaseBot_PW.HookStartSpeed",
-      "offset": 54832378,
+      "offset": 55292665,
       "hex": "000000000030a140"
     },
     {
       "name": "BaseBot_PW.HookReturnSpeed",
-      "offset": 54832389,
+      "offset": 55292676,
       "hex": "0000000000406a40"
     },
     {
       "name": "BaseBot_PW.HookReturnAttachSpeed",
-      "offset": 54832405,
+      "offset": 55292692,
       "hex": "0000000000405040"
     },
     {
       "name": "BaseBot_PW.Hook_Min",
-      "offset": 54832413,
+      "offset": 55292700,
       "hex": "333333333333f33f"
     },
     {
       "name": "BaseBot_PW.Hook_Max",
-      "offset": 54832421,
+      "offset": 55292708,
       "hex": "0000000000001040"
+    },
+    {
+      "name": "Player_PW.OneLife@a",
+      "offset": 54970813,
+      "hex": "6806ffffff1721fd01000000000000271f00160b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b"
+    },
+    {
+      "name": "Player_PW.OneLife@b",
+      "offset": 54971090,
+      "hex": "6806ffffff1721fd01000000000000271f00160b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b"
     }
   ]
 }

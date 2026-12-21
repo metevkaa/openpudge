@@ -57,6 +57,10 @@ class BP:
             pr['enum']=p.imp_name(r.i32())
         elif typename=='EnumProperty':
             en=r.i32(); pr['enum']=p.imp_name(en); pr['underlying']=self.read_prop(r)
+        elif typename in ('DelegateProperty','MulticastDelegateProperty','MulticastInlineDelegateProperty'):
+            pr['sig']=p.imp_name(r.i32())
+        elif typename=='FieldPathProperty':
+            pr['propclass']=self.fname(r)
         return pr
 
     def prop_by_index(self, i):
