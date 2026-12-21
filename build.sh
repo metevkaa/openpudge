@@ -62,5 +62,5 @@ KS=openpudge/keystore/openpudge.jks
   -storepass openpudge -keypass openpudge -dname "CN=OpenPudge, OU=Mod, O=OpenPudge, C=RU" >/dev/null 2>&1
 "$BT/zipalign" -f -p 4 openpudge/build/openpudge-unsigned-dex.apk openpudge/build/openpudge-aligned.apk
 "$BT/apksigner" sign --ks "$KS" --ks-pass pass:openpudge --key-pass pass:openpudge --ks-key-alias openpudge \
-  --out openpudge/build/OpenPudge-1.1.apk openpudge/build/openpudge-aligned.apk
-echo "Built: openpudge/build/OpenPudge-1.1.apk"
+  --out openpudge/build/OpenPudge-1.3.apk openpudge/build/openpudge-aligned.apk
+echo "Built: openpudge/build/OpenPudge-1.3.apk"

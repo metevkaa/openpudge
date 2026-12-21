@@ -19,7 +19,7 @@ def patch(plugin, prop, newval):
 one_life=json.load(open(os.path.join(ROOT,'work','one_life.json')))
 hard = {
     'format':'openpudge-plugin','format_version':1,
-    'id':'hard_mode','name':'Hard Mode: One Life','version':'1.1','author':'OpenPudge',
+    'id':'hard_mode','name':'Hard Mode: One Life','version':'1.3','author':'OpenPudge',
     'description':'Хард-мод с одной жизнью: боты стреляют чаще (1.2–4 с вместо 3–10 с), крюк летит быстрее (2200 вместо 1500), быстрее возвращается и анимируется. Если бот поймал игрока — уровень Menu_PW загружается заново (одна жизнь).',
     'patches':[
         patch('BaseBot_PW','StartHook_Delay',0.15),

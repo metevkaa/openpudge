@@ -107,6 +107,7 @@ def build_one_life():
     code=ucas[code_pos:code_pos+ssize]
     # expected ReSpawn context statements (41 bytes each) at true offsets 597 and 874
     repl=(b'\x68'+_st.pack('<i',-250)+b'\x17\x21'+_st.pack('<ii',509,0)+b'\x27\x1f\x00\x16')
+    repl=repl+b'\x04\x0b'  # EX_Return: прерываемubergraph, чтобы K2_DestroyActor не отменил travel
     repl=repl+b'\x0b'*(41-len(repl))
     assert len(repl)==41
     patches=[]

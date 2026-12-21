@@ -3,7 +3,7 @@
   "format_version": 1,
   "id": "hard_mode",
   "name": "Hard Mode: One Life",
-  "version": "1.1",
+  "version": "1.3",
   "author": "OpenPudge",
   "description": "Хард-мод с одной жизнью: боты стреляют чаще (1.2–4 с вместо 3–10 с), крюк летит быстрее (2200 вместо 1500), быстрее возвращается и анимируется. Если бот поймал игрока — уровень Menu_PW загружается заново (одна жизнь).",
   "patches": [
@@ -45,12 +45,12 @@
     {
       "name": "Player_PW.OneLife@a",
       "offset": 39664233,
-      "hex": "6806ffffff1721fd01000000000000271f00160b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b"
+      "hex": "6806ffffff1721fd01000000000000271f0016040b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b"
     },
     {
       "name": "Player_PW.OneLife@b",
       "offset": 39664510,
-      "hex": "6806ffffff1721fd01000000000000271f00160b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b"
+      "hex": "6806ffffff1721fd01000000000000271f0016040b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b"
     }
   ]
 }
